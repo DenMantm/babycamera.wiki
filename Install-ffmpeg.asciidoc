@@ -1,0 +1,14 @@
+-- install ffmpeg with alsa support
+
+git clone --depth=1 git://source.ffmpeg.org/ffmpeg.git
+
+./configure --extra-libs=-lasound --arch=armel --target-os=linux --enable-gpl --enable-libx264 --enable-nonfree
+
+#alternative 
+
+sudo ./configure –arch=armhf –target-os=linux –enable-gpl –enable-omx –enab
+le-omx-rpi –enable-nonfree –enable-libfreetype –extra-libs=-lasound –enable-
+libmp3lame
+
+make -j4
+sudo make install
