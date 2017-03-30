@@ -1,3 +1,7 @@
+sudo nano /etc/modules
+enter bcm2835-v4l2
+exist and save the fle
+sudo reboot
 launch server
 
 node websocket-relay.js supersecret 8081 8082
