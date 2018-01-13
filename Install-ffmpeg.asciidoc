@@ -1,4 +1,7 @@
 -- install ffmpeg with alsa support
+
+sudo modprobe bcm2835-v4l2
+
 sudo apt-get -y install libasound2-dev
 
 git clone --depth=1 git://source.ffmpeg.org/ffmpeg.git
