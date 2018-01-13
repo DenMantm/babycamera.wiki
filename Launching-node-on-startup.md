@@ -1,5 +1,10 @@
 to see processes fro root: sudo -u root forever list
 
+pi zero install node:
+https://github.com/sdesalas/node-pi-zero
+
+pi install node:
+http://thisdavej.com/beginners-guide-to-installing-node-js-on-a-raspberry-pi/
 
 1. Install forever globally
 
